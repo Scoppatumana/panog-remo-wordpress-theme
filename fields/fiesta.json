@@ -1,0 +1,548 @@
+[
+{
+"key": "fie001",
+"type": "image",
+"label": "Photo: Egg display at the Egg & Chicken Fiesta",
+"section": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition",
+"default": "<img alt=\"Egg display at the Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"548\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/egg-display-2025-768.webp\" srcset=\"{T}/assets/img/photos-bg/egg-display-2025-480.webp 480w, {T}/assets/img/photos-bg/egg-display-2025-640.webp 640w, {T}/assets/img/photos-bg/egg-display-2025-768.webp 768w, {T}/assets/img/photos-bg/egg-display-2025-960.webp 960w, {T}/assets/img/photos-bg/egg-display-2025-1200.webp 1200w, {T}/assets/img/photos-bg/egg-display-2025-1440.webp 1440w, {T}/assets/img/photos-bg/egg-display-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "fie002",
+"type": "text",
+"label": "Paragraph",
+"section": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition",
+"default": "Organised by PANOG Remo since 2023"
+},
+{
+"key": "fie003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition",
+"default": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition"
+},
+{
+"key": "fie004",
+"type": "text",
+"label": "Paragraph",
+"section": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition",
+"default": "Two days of expert lectures, exhibition stands, product launches and networking for poultry farmers, agribusinesses and everyone who cares about feeding Nigeria."
+},
+{
+"key": "fie005",
+"type": "text",
+"label": "Button text",
+"section": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition",
+"default": "Notify Me About the 5th Edition"
+},
+{
+"key": "fie006",
+"type": "text",
+"label": "Button text",
+"section": "Egg & Chicken Fiesta: Remo's Annual Poultry Exhibition",
+"default": "See 2026 Highlights"
+},
+{
+"key": "fie007",
+"type": "text",
+"label": "Short text",
+"section": "5th edition: date coming soon",
+"default": "5th edition · Date coming soon"
+},
+{
+"key": "fie008",
+"type": "text",
+"label": "Section heading",
+"section": "5th edition: date coming soon",
+"default": "5th edition: date coming soon"
+},
+{
+"key": "fie009",
+"type": "text",
+"label": "Paragraph",
+"section": "5th edition: date coming soon",
+"default": "Registration for the 4th edition has closed. The date and venue for the 5th Egg & Chicken Fiesta will be announced here. Leave your details and we'll tell you as soon as registration opens."
+},
+{
+"key": "fie010",
+"type": "text",
+"label": "Paragraph",
+"section": "5th edition: date coming soon",
+"default": "Want to exhibit or sponsor? <a href=\"/contact-us/?topic=exhibit\">Talk to us about exhibiting</a>."
+},
+{
+"key": "fie011",
+"type": "text",
+"label": "Paragraph",
+"section": "What is the Egg & Chicken Fiesta?",
+"default": "01 / About the Fiesta"
+},
+{
+"key": "fie012",
+"type": "text",
+"label": "Section heading",
+"section": "What is the Egg & Chicken Fiesta?",
+"default": "What is the Egg & Chicken Fiesta?"
+},
+{
+"key": "fie013",
+"type": "text",
+"label": "Paragraph",
+"section": "What is the Egg & Chicken Fiesta?",
+"default": "The Egg & Chicken Fiesta is an annual poultry exhibition and knowledge-sharing event organised by the Poultry Association of Nigeria, Remo Zone (PANOG Remo) in Sagamu, Ogun State. It brings farmers, input companies, experts, royal fathers, government and students together to grow a stronger poultry industry and close Nigeria's protein gap."
+},
+{
+"key": "fie014",
+"type": "image",
+"label": "Photo: Crowd at the 2025 Egg & Chicken Fiesta",
+"section": "What is the Egg & Chicken Fiesta?",
+"default": "<img alt=\"Crowd at the 2025 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/crowd-2025-768.webp\" srcset=\"{T}/assets/img/photos/crowd-2025-320.webp 320w, {T}/assets/img/photos/crowd-2025-400.webp 400w, {T}/assets/img/photos/crowd-2025-480.webp 480w, {T}/assets/img/photos/crowd-2025-560.webp 560w, {T}/assets/img/photos/crowd-2025-640.webp 640w, {T}/assets/img/photos/crowd-2025-768.webp 768w, {T}/assets/img/photos/crowd-2025-960.webp 960w, {T}/assets/img/photos/crowd-2025-1200.webp 1200w, {T}/assets/img/photos/crowd-2025-1440.webp 1440w, {T}/assets/img/photos/crowd-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "fie015",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "02 / The programme"
+},
+{
+"key": "fie016",
+"type": "text",
+"label": "Section heading",
+"section": "What happens at the Fiesta",
+"default": "What happens at the Fiesta"
+},
+{
+"key": "fie017",
+"type": "text",
+"label": "Sub-heading",
+"section": "What happens at the Fiesta",
+"default": "Expert lectures"
+},
+{
+"key": "fie018",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "Practical sessions on disease control, nutrition, farm management, food security and finance."
+},
+{
+"key": "fie019",
+"type": "text",
+"label": "Sub-heading",
+"section": "What happens at the Fiesta",
+"default": "Exhibition stands"
+},
+{
+"key": "fie020",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "Feed, veterinary, equipment, technology and finance companies, all in one hall."
+},
+{
+"key": "fie021",
+"type": "text",
+"label": "Sub-heading",
+"section": "What happens at the Fiesta",
+"default": "Product launches"
+},
+{
+"key": "fie022",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "Be among the first to see new poultry products."
+},
+{
+"key": "fie023",
+"type": "text",
+"label": "Sub-heading",
+"section": "What happens at the Fiesta",
+"default": "Bonanza and discounts"
+},
+{
+"key": "fie024",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "On-site offers from exhibiting companies."
+},
+{
+"key": "fie025",
+"type": "text",
+"label": "Sub-heading",
+"section": "What happens at the Fiesta",
+"default": "Cooking and processing"
+},
+{
+"key": "fie026",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "A cooking competition and chicken processing demonstration, from farm to table."
+},
+{
+"key": "fie027",
+"type": "text",
+"label": "Sub-heading",
+"section": "What happens at the Fiesta",
+"default": "Networking"
+},
+{
+"key": "fie028",
+"type": "text",
+"label": "Paragraph",
+"section": "What happens at the Fiesta",
+"default": "Meet the suppliers, vets, buyers and farmers who matter to your business."
+},
+{
+"key": "fie029",
+"type": "image",
+"label": "Photo: Exhibitor team at the 2025 Egg & Chicken Fiesta",
+"section": "Who should attend",
+"default": "<img alt=\"Exhibitor team at the 2025 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/exhibitors-2025-768.webp\" srcset=\"{T}/assets/img/photos/exhibitors-2025-320.webp 320w, {T}/assets/img/photos/exhibitors-2025-400.webp 400w, {T}/assets/img/photos/exhibitors-2025-480.webp 480w, {T}/assets/img/photos/exhibitors-2025-560.webp 560w, {T}/assets/img/photos/exhibitors-2025-640.webp 640w, {T}/assets/img/photos/exhibitors-2025-768.webp 768w, {T}/assets/img/photos/exhibitors-2025-960.webp 960w, {T}/assets/img/photos/exhibitors-2025-1200.webp 1200w, {T}/assets/img/photos/exhibitors-2025-1440.webp 1440w, {T}/assets/img/photos/exhibitors-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "fie030",
+"type": "text",
+"label": "Paragraph",
+"section": "Who should attend",
+"default": "03 / Audience"
+},
+{
+"key": "fie031",
+"type": "text",
+"label": "Section heading",
+"section": "Who should attend",
+"default": "Who should attend"
+},
+{
+"key": "fie032",
+"type": "text",
+"label": "List item",
+"section": "Who should attend",
+"default": "Poultry farmers of every size"
+},
+{
+"key": "fie033",
+"type": "text",
+"label": "List item",
+"section": "Who should attend",
+"default": "Veterinary and animal health professionals"
+},
+{
+"key": "fie034",
+"type": "text",
+"label": "List item",
+"section": "Who should attend",
+"default": "Feed and input suppliers"
+},
+{
+"key": "fie035",
+"type": "text",
+"label": "List item",
+"section": "Who should attend",
+"default": "Agribusiness investors and banks"
+},
+{
+"key": "fie036",
+"type": "text",
+"label": "List item",
+"section": "Who should attend",
+"default": "Students and young agripreneurs"
+},
+{
+"key": "fie037",
+"type": "text",
+"label": "List item",
+"section": "Who should attend",
+"default": "Food entrepreneurs and processors"
+},
+{
+"key": "fie038",
+"type": "text",
+"label": "Paragraph",
+"section": "Four editions so far",
+"default": "04 / History"
+},
+{
+"key": "fie039",
+"type": "text",
+"label": "Section heading",
+"section": "Four editions so far",
+"default": "Four editions so far"
+},
+{
+"key": "fie040",
+"type": "image",
+"label": "Photo: Egg & Chicken Fiesta 2023",
+"section": "Four editions so far",
+"default": "<img alt=\"Egg &amp; Chicken Fiesta 2023\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw\" src=\"{T}/assets/img/photos/guests-seated-2024-768.webp\" srcset=\"{T}/assets/img/photos/guests-seated-2024-320.webp 320w, {T}/assets/img/photos/guests-seated-2024-400.webp 400w, {T}/assets/img/photos/guests-seated-2024-480.webp 480w, {T}/assets/img/photos/guests-seated-2024-560.webp 560w, {T}/assets/img/photos/guests-seated-2024-640.webp 640w, {T}/assets/img/photos/guests-seated-2024-768.webp 768w, {T}/assets/img/photos/guests-seated-2024-960.webp 960w, {T}/assets/img/photos/guests-seated-2024-1200.webp 1200w, {T}/assets/img/photos/guests-seated-2024-1440.webp 1440w, {T}/assets/img/photos/guests-seated-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw",
+"loading": "lazy"
+}
+},
+{
+"key": "fie041",
+"type": "text",
+"label": "Paragraph",
+"section": "Four editions so far",
+"default": "<span class=\"cat\">1st edition</span><span>2023</span>"
+},
+{
+"key": "fie042",
+"type": "text",
+"label": "Sub-heading",
+"section": "Four editions so far",
+"default": "Egg & Chicken Fiesta 2023"
+},
+{
+"key": "fie043",
+"type": "text",
+"label": "Link / button text",
+"section": "Four editions so far",
+"default": "See the 2023 photos"
+},
+{
+"key": "fie044",
+"type": "image",
+"label": "Photo: Egg & Chicken Fiesta 2024",
+"section": "Four editions so far",
+"default": "<img alt=\"Egg &amp; Chicken Fiesta 2024\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw\" src=\"{T}/assets/img/photos/hall-audience-2024-768.webp\" srcset=\"{T}/assets/img/photos/hall-audience-2024-320.webp 320w, {T}/assets/img/photos/hall-audience-2024-400.webp 400w, {T}/assets/img/photos/hall-audience-2024-480.webp 480w, {T}/assets/img/photos/hall-audience-2024-560.webp 560w, {T}/assets/img/photos/hall-audience-2024-640.webp 640w, {T}/assets/img/photos/hall-audience-2024-768.webp 768w, {T}/assets/img/photos/hall-audience-2024-960.webp 960w, {T}/assets/img/photos/hall-audience-2024-1200.webp 1200w, {T}/assets/img/photos/hall-audience-2024-1440.webp 1440w, {T}/assets/img/photos/hall-audience-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw",
+"loading": "lazy"
+}
+},
+{
+"key": "fie045",
+"type": "text",
+"label": "Paragraph",
+"section": "Four editions so far",
+"default": "<span class=\"cat\">2nd edition</span><span>2024</span>"
+},
+{
+"key": "fie046",
+"type": "text",
+"label": "Sub-heading",
+"section": "Four editions so far",
+"default": "Egg & Chicken Fiesta 2024"
+},
+{
+"key": "fie047",
+"type": "text",
+"label": "Link / button text",
+"section": "Four editions so far",
+"default": "See the 2024 photos"
+},
+{
+"key": "fie048",
+"type": "image",
+"label": "Photo: Egg & Chicken Fiesta 2025",
+"section": "Four editions so far",
+"default": "<img alt=\"Egg &amp; Chicken Fiesta 2025\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw\" src=\"{T}/assets/img/photos/members-group-2025-768.webp\" srcset=\"{T}/assets/img/photos/members-group-2025-320.webp 320w, {T}/assets/img/photos/members-group-2025-400.webp 400w, {T}/assets/img/photos/members-group-2025-480.webp 480w, {T}/assets/img/photos/members-group-2025-560.webp 560w, {T}/assets/img/photos/members-group-2025-640.webp 640w, {T}/assets/img/photos/members-group-2025-768.webp 768w, {T}/assets/img/photos/members-group-2025-960.webp 960w, {T}/assets/img/photos/members-group-2025-1200.webp 1200w, {T}/assets/img/photos/members-group-2025-1440.webp 1440w, {T}/assets/img/photos/members-group-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw",
+"loading": "lazy"
+}
+},
+{
+"key": "fie049",
+"type": "text",
+"label": "Paragraph",
+"section": "Four editions so far",
+"default": "<span class=\"cat\">3rd edition</span><span>2025</span>"
+},
+{
+"key": "fie050",
+"type": "text",
+"label": "Sub-heading",
+"section": "Four editions so far",
+"default": "Egg & Chicken Fiesta 2025"
+},
+{
+"key": "fie051",
+"type": "text",
+"label": "Link / button text",
+"section": "Four editions so far",
+"default": "See the 2025 photos"
+},
+{
+"key": "fie052",
+"type": "image",
+"label": "Photo: Egg & Chicken Fiesta 2026",
+"section": "Four editions so far",
+"default": "<img alt=\"Egg &amp; Chicken Fiesta 2026\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw\" src=\"{T}/assets/img/photos/sponsors-2026-768.webp\" srcset=\"{T}/assets/img/photos/sponsors-2026-320.webp 320w, {T}/assets/img/photos/sponsors-2026-400.webp 400w, {T}/assets/img/photos/sponsors-2026-480.webp 480w, {T}/assets/img/photos/sponsors-2026-560.webp 560w, {T}/assets/img/photos/sponsors-2026-640.webp 640w, {T}/assets/img/photos/sponsors-2026-768.webp 768w, {T}/assets/img/photos/sponsors-2026-960.webp 960w, {T}/assets/img/photos/sponsors-2026-1200.webp 1200w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 25vw",
+"loading": "lazy"
+}
+},
+{
+"key": "fie053",
+"type": "text",
+"label": "Paragraph",
+"section": "Four editions so far",
+"default": "<span class=\"cat\">4th edition</span><span>2026</span>"
+},
+{
+"key": "fie054",
+"type": "text",
+"label": "Sub-heading",
+"section": "Four editions so far",
+"default": "Egg & Chicken Fiesta 2026"
+},
+{
+"key": "fie055",
+"type": "text",
+"label": "Link / button text",
+"section": "Four editions so far",
+"default": "Read the 2026 highlights"
+},
+{
+"key": "fie056",
+"type": "text",
+"label": "Paragraph",
+"section": "Exhibit or sponsor",
+"default": "05 / Exhibitors"
+},
+{
+"key": "fie057",
+"type": "text",
+"label": "Section heading",
+"section": "Exhibit or sponsor",
+"default": "Exhibit or sponsor"
+},
+{
+"key": "fie058",
+"type": "text",
+"label": "Paragraph",
+"section": "Exhibit or sponsor",
+"default": "Put your products in front of Remo's poultry farmers. The 2026 edition hosted 24 exhibiting companies across feed and nutrition, animal health, biosecurity, equipment, agro inputs, finance and logistics."
+},
+{
+"key": "fie059",
+"type": "text",
+"label": "Button text",
+"section": "Exhibit or sponsor",
+"default": "Talk to Us About Exhibiting"
+},
+{
+"key": "fie060",
+"type": "text",
+"label": "Button text",
+"section": "Exhibit or sponsor",
+"default": "Meet Past Exhibitors"
+},
+{
+"key": "fie061",
+"type": "image",
+"label": "Photo: Feed company stand at the Egg & Chicken Fiesta",
+"section": "Exhibit or sponsor",
+"default": "<img alt=\"Feed company stand at the Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/feed-stand-2024-768.webp\" srcset=\"{T}/assets/img/photos/feed-stand-2024-320.webp 320w, {T}/assets/img/photos/feed-stand-2024-400.webp 400w, {T}/assets/img/photos/feed-stand-2024-480.webp 480w, {T}/assets/img/photos/feed-stand-2024-560.webp 560w, {T}/assets/img/photos/feed-stand-2024-640.webp 640w, {T}/assets/img/photos/feed-stand-2024-768.webp 768w, {T}/assets/img/photos/feed-stand-2024-960.webp 960w, {T}/assets/img/photos/feed-stand-2024-1200.webp 1200w, {T}/assets/img/photos/feed-stand-2024-1440.webp 1440w, {T}/assets/img/photos/feed-stand-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "fie062",
+"type": "text",
+"label": "Paragraph",
+"section": "Fiesta questions",
+"default": "Questions"
+},
+{
+"key": "fie063",
+"type": "text",
+"label": "Section heading",
+"section": "Fiesta questions",
+"default": "Fiesta questions"
+},
+{
+"key": "fie064",
+"type": "text",
+"label": "Sub-heading",
+"section": "Fiesta questions",
+"default": "When is the next Egg & Chicken Fiesta?"
+},
+{
+"key": "fie065",
+"type": "text",
+"label": "Paragraph",
+"section": "Fiesta questions",
+"default": "The 5th edition date will be announced on this page. Register your interest above to be told first."
+},
+{
+"key": "fie066",
+"type": "text",
+"label": "Sub-heading",
+"section": "Fiesta questions",
+"default": "Where is it held?"
+},
+{
+"key": "fie067",
+"type": "text",
+"label": "Paragraph",
+"section": "Fiesta questions",
+"default": "The 4th edition held at the Akarigbo Royal Palace Hall, Ita Oba, Sagamu, Ogun State. The venue for the next edition will be announced with the date."
+},
+{
+"key": "fie068",
+"type": "text",
+"label": "Sub-heading",
+"section": "Fiesta questions",
+"default": "Who organises it?"
+},
+{
+"key": "fie069",
+"type": "text",
+"label": "Paragraph",
+"section": "Fiesta questions",
+"default": "The Poultry Association of Nigeria, Ogun State Chapter, Remo Zone (PANOG Remo)."
+},
+{
+"key": "fie070",
+"type": "text",
+"label": "Sub-heading",
+"section": "Fiesta questions",
+"default": "How do I exhibit or sponsor?"
+},
+{
+"key": "fie071",
+"type": "text",
+"label": "Paragraph",
+"section": "Fiesta questions",
+"default": "Call the secretariat on <a href=\"tel:{tel}\">{phone}</a> or <a href=\"/contact-us/?topic=exhibit\">send us a message</a>."
+},
+{
+"key": "fie072",
+"type": "text",
+"label": "Sub-heading",
+"section": "Fiesta questions",
+"default": "Is there a registration fee?"
+},
+{
+"key": "fie073",
+"type": "text",
+"label": "Paragraph",
+"section": "Fiesta questions",
+"default": "Fees for the 5th edition will be published when registration opens."
+}
+]

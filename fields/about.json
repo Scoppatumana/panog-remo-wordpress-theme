@@ -1,0 +1,643 @@
+[
+{
+"key": "abo001",
+"type": "image",
+"label": "Photo: PANOG Remo executives and guests at the Egg & Chicken Fiesta",
+"section": "About PANOG Remo: Poultry Association of Nigeria, Remo Zone",
+"default": "<img alt=\"PANOG Remo executives and guests at the Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/executives-2024-768.webp\" srcset=\"{T}/assets/img/photos-bg/executives-2024-480.webp 480w, {T}/assets/img/photos-bg/executives-2024-640.webp 640w, {T}/assets/img/photos-bg/executives-2024-768.webp 768w, {T}/assets/img/photos-bg/executives-2024-960.webp 960w, {T}/assets/img/photos-bg/executives-2024-1200.webp 1200w, {T}/assets/img/photos-bg/executives-2024-1440.webp 1440w, {T}/assets/img/photos-bg/executives-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "abo002",
+"type": "text",
+"label": "Paragraph",
+"section": "About PANOG Remo: Poultry Association of Nigeria, Remo Zone",
+"default": "About us"
+},
+{
+"key": "abo003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "About PANOG Remo: Poultry Association of Nigeria, Remo Zone",
+"default": "About PANOG Remo: Poultry Association of Nigeria, Remo Zone"
+},
+{
+"key": "abo004",
+"type": "text",
+"label": "Paragraph",
+"section": "About PANOG Remo: Poultry Association of Nigeria, Remo Zone",
+"default": "Serving broiler, egg and chick producers and allied poultry businesses across Remoland since 2002."
+},
+{
+"key": "abo005",
+"type": "text",
+"label": "Paragraph",
+"section": "Who we are",
+"default": "01 / Who we are"
+},
+{
+"key": "abo006",
+"type": "text",
+"label": "Section heading",
+"section": "Who we are",
+"default": "Who we are"
+},
+{
+"key": "abo007",
+"type": "text",
+"label": "Paragraph",
+"section": "Who we are",
+"default": "The Poultry Association of Nigeria, Ogun State Chapter, Remo Zone (PANOG Remo) is a non-governmental association of poultry operators in Remoland, covering Sagamu, Ikenne and Remo North. We represent the whole poultry value chain: broiler and egg producers, hatcheries and chick suppliers, feed and input dealers, processors and the allied companies that serve them."
+},
+{
+"key": "abo008",
+"type": "text",
+"label": "Paragraph",
+"section": "Who we are",
+"default": "Our work starts with communication. We make sure policymakers hear the concerns and needs of poultry farmers, and we make sure our members understand and follow the regulations and standards that keep the industry healthy and trusted. Around that, we build skills, settle disputes, protect members' welfare and bring the industry together every year at the <a href=\"/egg-and-chicken-fiesta/\">Egg &amp; Chicken Fiesta</a>."
+},
+{
+"key": "abo009",
+"type": "image",
+"label": "Photo: PANOG Remo members in matching attire at the 2025 Egg & Chic",
+"section": "Who we are",
+"default": "<img alt=\"PANOG Remo members in matching attire at the 2025 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/members-group-2025-768.webp\" srcset=\"{T}/assets/img/photos/members-group-2025-320.webp 320w, {T}/assets/img/photos/members-group-2025-400.webp 400w, {T}/assets/img/photos/members-group-2025-480.webp 480w, {T}/assets/img/photos/members-group-2025-560.webp 560w, {T}/assets/img/photos/members-group-2025-640.webp 640w, {T}/assets/img/photos/members-group-2025-768.webp 768w, {T}/assets/img/photos/members-group-2025-960.webp 960w, {T}/assets/img/photos/members-group-2025-1200.webp 1200w, {T}/assets/img/photos/members-group-2025-1440.webp 1440w, {T}/assets/img/photos/members-group-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo010",
+"type": "image",
+"label": "Photo: Guests seated at an Egg & Chicken Fiesta session",
+"section": "Who we are",
+"default": "<img alt=\"Guests seated at an Egg &amp; Chicken Fiesta session\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) 50vw, 25vw\" src=\"{T}/assets/img/photos/guests-seated-2024-768.webp\" srcset=\"{T}/assets/img/photos/guests-seated-2024-320.webp 320w, {T}/assets/img/photos/guests-seated-2024-400.webp 400w, {T}/assets/img/photos/guests-seated-2024-480.webp 480w, {T}/assets/img/photos/guests-seated-2024-560.webp 560w, {T}/assets/img/photos/guests-seated-2024-640.webp 640w, {T}/assets/img/photos/guests-seated-2024-768.webp 768w, {T}/assets/img/photos/guests-seated-2024-960.webp 960w, {T}/assets/img/photos/guests-seated-2024-1200.webp 1200w, {T}/assets/img/photos/guests-seated-2024-1440.webp 1440w, {T}/assets/img/photos/guests-seated-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) 50vw, 25vw",
+"loading": "lazy"
+}
+},
+{
+"key": "abo011",
+"type": "text",
+"label": "Text",
+"section": "Who we are",
+"default": "Since 2002"
+},
+{
+"key": "abo012",
+"type": "text",
+"label": "Small text",
+"section": "Who we are",
+"default": "{years} years in Remoland"
+},
+{
+"key": "abo013",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "02 / Our story"
+},
+{
+"key": "abo014",
+"type": "text",
+"label": "Section heading",
+"section": "Our story since 2002",
+"default": "Our story since 2002"
+},
+{
+"key": "abo015",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "For more than two decades PANOG Remo has been the meeting point for poultry farmers in Remoland. Today the association trains its members, works alongside government and hosts the Egg & Chicken Fiesta, one of the most anticipated poultry events in Southwest Nigeria."
+},
+{
+"key": "abo016",
+"type": "text",
+"label": "Bold text",
+"section": "Our story since 2002",
+"default": "2002"
+},
+{
+"key": "abo017",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "PANOG Remo is established as the Remo Zone of the Poultry Association of Nigeria, Ogun State Chapter."
+},
+{
+"key": "abo018",
+"type": "text",
+"label": "Bold text",
+"section": "Our story since 2002",
+"default": "2023"
+},
+{
+"key": "abo019",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "The 1st Egg & Chicken Fiesta brings Remo's farmers, suppliers and experts together in Sagamu."
+},
+{
+"key": "abo020",
+"type": "text",
+"label": "Bold text",
+"section": "Our story since 2002",
+"default": "2024–2025"
+},
+{
+"key": "abo021",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "The Fiesta returns for its 2nd and 3rd editions, with more exhibitors, speakers and guests each year."
+},
+{
+"key": "abo022",
+"type": "text",
+"label": "Bold text",
+"section": "Our story since 2002",
+"default": "2026"
+},
+{
+"key": "abo023",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "The 4th edition holds at the Akarigbo Royal Palace Hall, Sagamu, with the Akarigbo of Remoland as Royal Father and Grand Patron and 24 exhibiting companies. <a href=\"/egg-and-chicken-fiesta/2026-edition/\">See the highlights</a>."
+},
+{
+"key": "abo024",
+"type": "text",
+"label": "Bold text",
+"section": "Our story since 2002",
+"default": "Next"
+},
+{
+"key": "abo025",
+"type": "text",
+"label": "Paragraph",
+"section": "Our story since 2002",
+"default": "The 5th edition. Date coming soon. <a href=\"/egg-and-chicken-fiesta/#notify\">Get notified</a>."
+},
+{
+"key": "abo026",
+"type": "text",
+"label": "Paragraph",
+"section": "Mission and vision",
+"default": "03 / Purpose"
+},
+{
+"key": "abo027",
+"type": "text",
+"label": "Section heading",
+"section": "Mission and vision",
+"default": "Mission and vision"
+},
+{
+"key": "abo028",
+"type": "text",
+"label": "Sub-heading",
+"section": "Mission and vision",
+"default": "Our mission"
+},
+{
+"key": "abo029",
+"type": "text",
+"label": "Paragraph",
+"section": "Mission and vision",
+"default": "To promote poultry businesses and poultry products among the public, to protect poultry farmers and the industry from harmful legislation and policies, and to champion policies and laws that help the industry thrive."
+},
+{
+"key": "abo030",
+"type": "text",
+"label": "Sub-heading",
+"section": "Mission and vision",
+"default": "Our vision"
+},
+{
+"key": "abo031",
+"type": "text",
+"label": "Paragraph",
+"section": "Mission and vision",
+"default": "To be a leading, respected trade association that advances the interests of its members and the growth of the poultry industry in Remo and beyond."
+},
+{
+"key": "abo032",
+"type": "text",
+"label": "Paragraph",
+"section": "Our values",
+"default": "04 / Values"
+},
+{
+"key": "abo033",
+"type": "text",
+"label": "Section heading",
+"section": "Our values",
+"default": "Our values"
+},
+{
+"key": "abo034",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our values",
+"default": "Unity"
+},
+{
+"key": "abo035",
+"type": "text",
+"label": "Paragraph",
+"section": "Our values",
+"default": "Farmers are stronger when they speak with one voice."
+},
+{
+"key": "abo036",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our values",
+"default": "Integrity"
+},
+{
+"key": "abo037",
+"type": "text",
+"label": "Paragraph",
+"section": "Our values",
+"default": "We deal honestly with members, partners and government."
+},
+{
+"key": "abo038",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our values",
+"default": "Knowledge"
+},
+{
+"key": "abo039",
+"type": "text",
+"label": "Paragraph",
+"section": "Our values",
+"default": "Better information makes better farmers."
+},
+{
+"key": "abo040",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our values",
+"default": "Service"
+},
+{
+"key": "abo041",
+"type": "text",
+"label": "Paragraph",
+"section": "Our values",
+"default": "The association exists for its members."
+},
+{
+"key": "abo042",
+"type": "text",
+"label": "Paragraph",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "05 / Structure"
+},
+{
+"key": "abo043",
+"type": "text",
+"label": "Section heading",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Where we fit: PAN, Ogun State and Remo"
+},
+{
+"key": "abo044",
+"type": "text",
+"label": "Paragraph",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "PANOG Remo is one of the zones of the Poultry Association of Nigeria, Ogun State Chapter (PANOG), alongside Egba, Ijebu, Yewa, Ota and Mowe. The state chapter is part of the national Poultry Association of Nigeria. This structure lets Remo's farmers act locally while their concerns reach state and national level."
+},
+{
+"key": "abo045",
+"type": "text",
+"label": "Link / button text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Visit the PANOG Ogun State Chapter website"
+},
+{
+"key": "abo046",
+"type": "text",
+"label": "Text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Poultry Association of Nigeria"
+},
+{
+"key": "abo047",
+"type": "text",
+"label": "Text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Ogun State Chapter (PANOG)"
+},
+{
+"key": "abo048",
+"type": "text",
+"label": "Short text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Egba"
+},
+{
+"key": "abo049",
+"type": "text",
+"label": "Short text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Ijebu"
+},
+{
+"key": "abo050",
+"type": "text",
+"label": "Short text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Remo"
+},
+{
+"key": "abo051",
+"type": "text",
+"label": "Short text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Yewa"
+},
+{
+"key": "abo052",
+"type": "text",
+"label": "Short text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Ota"
+},
+{
+"key": "abo053",
+"type": "text",
+"label": "Short text",
+"section": "Where we fit: PAN, Ogun State and Remo",
+"default": "Mowe"
+},
+{
+"key": "abo054",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "06 / Leadership"
+},
+{
+"key": "abo055",
+"type": "text",
+"label": "Section heading",
+"section": "Our leadership",
+"default": "Our leadership"
+},
+{
+"key": "abo056",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "The executive council leads the association's work, represents members and organises the Egg & Chicken Fiesta."
+},
+{
+"key": "abo057",
+"type": "image",
+"label": "Photo: Mr. Asimi Babatunde, Chairman, PANOG Remo",
+"section": "Our leadership",
+"default": "<img alt=\"Mr. Asimi Babatunde, Chairman, PANOG Remo\" decoding=\"async\" height=\"600\" loading=\"lazy\" sizes=\"(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px\" src=\"{T}/assets/img/team/asimi-babatunde.webp\" srcset=\"{T}/assets/img/team/asimi-babatunde-240.webp 240w, {T}/assets/img/team/asimi-babatunde-360.webp 360w, {T}/assets/img/team/asimi-babatunde.webp 480w\" width=\"480\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo058",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our leadership",
+"default": "Mr. Asimi Babatunde"
+},
+{
+"key": "abo059",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "Chairman"
+},
+{
+"key": "abo060",
+"type": "image",
+"label": "Photo: Mrs. Janet Adegboye, Vice Chairman, PANOG Remo",
+"section": "Our leadership",
+"default": "<img alt=\"Mrs. Janet Adegboye, Vice Chairman, PANOG Remo\" decoding=\"async\" height=\"600\" loading=\"lazy\" sizes=\"(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px\" src=\"{T}/assets/img/team/janet-adegboye.webp\" srcset=\"{T}/assets/img/team/janet-adegboye-240.webp 240w, {T}/assets/img/team/janet-adegboye-360.webp 360w, {T}/assets/img/team/janet-adegboye.webp 480w\" width=\"480\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo061",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our leadership",
+"default": "Mrs. Janet Adegboye"
+},
+{
+"key": "abo062",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "Vice Chairman"
+},
+{
+"key": "abo063",
+"type": "image",
+"label": "Photo: Mr. Odukoya Lukman, General Secretary, PANOG Remo",
+"section": "Our leadership",
+"default": "<img alt=\"Mr. Odukoya Lukman, General Secretary, PANOG Remo\" decoding=\"async\" height=\"600\" loading=\"lazy\" sizes=\"(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px\" src=\"{T}/assets/img/team/odukoya-lukman.webp\" srcset=\"{T}/assets/img/team/odukoya-lukman-240.webp 240w, {T}/assets/img/team/odukoya-lukman-360.webp 360w, {T}/assets/img/team/odukoya-lukman.webp 480w\" width=\"480\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo064",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our leadership",
+"default": "Mr. Odukoya Lukman"
+},
+{
+"key": "abo065",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "General Secretary"
+},
+{
+"key": "abo066",
+"type": "image",
+"label": "Photo: Mrs. Adejoke Awonoren, Financial Secretary, PANOG Remo",
+"section": "Our leadership",
+"default": "<img alt=\"Mrs. Adejoke Awonoren, Financial Secretary, PANOG Remo\" decoding=\"async\" height=\"600\" loading=\"lazy\" sizes=\"(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px\" src=\"{T}/assets/img/team/adejoke-awonoren.webp\" srcset=\"{T}/assets/img/team/adejoke-awonoren-240.webp 240w, {T}/assets/img/team/adejoke-awonoren-360.webp 360w, {T}/assets/img/team/adejoke-awonoren.webp 480w\" width=\"480\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo067",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our leadership",
+"default": "Mrs. Adejoke Awonoren"
+},
+{
+"key": "abo068",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "Financial Secretary"
+},
+{
+"key": "abo069",
+"type": "image",
+"label": "Photo: Alhaji S.B.O Omisanya, Ex-Officio 1, PANOG Remo",
+"section": "Our leadership",
+"default": "<img alt=\"Alhaji S.B.O Omisanya, Ex-Officio 1, PANOG Remo\" decoding=\"async\" height=\"600\" loading=\"lazy\" sizes=\"(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px\" src=\"{T}/assets/img/team/sbo-omisanya.webp\" srcset=\"{T}/assets/img/team/sbo-omisanya-240.webp 240w, {T}/assets/img/team/sbo-omisanya-360.webp 360w, {T}/assets/img/team/sbo-omisanya.webp 480w\" width=\"480\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo070",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our leadership",
+"default": "Alhaji S.B.O Omisanya"
+},
+{
+"key": "abo071",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "Ex-Officio 1"
+},
+{
+"key": "abo072",
+"type": "image",
+"label": "Photo: Mrs. Bimbo Odunowo, Ex-Officio 2, PANOG Remo",
+"section": "Our leadership",
+"default": "<img alt=\"Mrs. Bimbo Odunowo, Ex-Officio 2, PANOG Remo\" decoding=\"async\" height=\"600\" loading=\"lazy\" sizes=\"(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px\" src=\"{T}/assets/img/team/bimbo-odunowo.webp\" srcset=\"{T}/assets/img/team/bimbo-odunowo-240.webp 240w, {T}/assets/img/team/bimbo-odunowo-360.webp 360w, {T}/assets/img/team/bimbo-odunowo.webp 480w\" width=\"480\"/>",
+"attrs": {
+"sizes": "(max-width: 700px) 44vw, (max-width: 1100px) 30vw, 180px",
+"loading": "lazy"
+}
+},
+{
+"key": "abo073",
+"type": "text",
+"label": "Sub-heading",
+"section": "Our leadership",
+"default": "Mrs. Bimbo Odunowo"
+},
+{
+"key": "abo074",
+"type": "text",
+"label": "Paragraph",
+"section": "Our leadership",
+"default": "Ex-Officio 2"
+},
+{
+"key": "abo075",
+"type": "text",
+"label": "Paragraph",
+"section": "What members and partners can expect",
+"default": "07 / Working with us"
+},
+{
+"key": "abo076",
+"type": "text",
+"label": "Section heading",
+"section": "What members and partners can expect",
+"default": "What members and partners can expect"
+},
+{
+"key": "abo077",
+"type": "text",
+"label": "Sub-heading",
+"section": "What members and partners can expect",
+"default": "Members"
+},
+{
+"key": "abo078",
+"type": "text",
+"label": "Paragraph",
+"section": "What members and partners can expect",
+"default": "A collective voice with government, regular training, invitations to the Fiesta and a network of farmers and suppliers."
+},
+{
+"key": "abo079",
+"type": "text",
+"label": "Sub-heading",
+"section": "What members and partners can expect",
+"default": "Companies and exhibitors"
+},
+{
+"key": "abo080",
+"type": "text",
+"label": "Paragraph",
+"section": "What members and partners can expect",
+"default": "Direct access to Remo's poultry farmers through the Fiesta and association programmes."
+},
+{
+"key": "abo081",
+"type": "text",
+"label": "Sub-heading",
+"section": "What members and partners can expect",
+"default": "Government and agencies"
+},
+{
+"key": "abo082",
+"type": "text",
+"label": "Paragraph",
+"section": "What members and partners can expect",
+"default": "An organised, accountable partner for poultry policy, programmes and regulation in Remo. <a href=\"/our-services/\">See what we do</a>."
+},
+{
+"key": "abo083",
+"type": "text",
+"label": "Section heading",
+"section": "Work with us",
+"default": "Work with us"
+},
+{
+"key": "abo084",
+"type": "text",
+"label": "Paragraph",
+"section": "Work with us",
+"default": "Join as a member, exhibit at the next Fiesta or partner on a programme for Remo's poultry farmers."
+},
+{
+"key": "abo085",
+"type": "text",
+"label": "Button text",
+"section": "Work with us",
+"default": "Join PANOG Remo"
+},
+{
+"key": "abo086",
+"type": "text",
+"label": "Button text",
+"section": "Work with us",
+"default": "Get in Touch"
+}
+]

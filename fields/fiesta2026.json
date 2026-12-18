@@ -1,0 +1,538 @@
+[
+{
+"key": "fie001",
+"type": "image",
+"label": "Photo: Sponsors and exhibitors of the 2026 Egg & Chicken Fiesta",
+"section": "Egg & Chicken Fiesta 2026: 4th Edition Highlights",
+"default": "<img alt=\"Sponsors and exhibitors of the 2026 Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/sponsors-2026-768.webp\" srcset=\"{T}/assets/img/photos-bg/sponsors-2026-480.webp 480w, {T}/assets/img/photos-bg/sponsors-2026-640.webp 640w, {T}/assets/img/photos-bg/sponsors-2026-768.webp 768w, {T}/assets/img/photos-bg/sponsors-2026-960.webp 960w, {T}/assets/img/photos-bg/sponsors-2026-1200.webp 1200w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "fie002",
+"type": "text",
+"label": "Paragraph",
+"section": "Egg & Chicken Fiesta 2026: 4th Edition Highlights",
+"default": "4th edition · 24–25 March 2026 · Sagamu"
+},
+{
+"key": "fie003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Egg & Chicken Fiesta 2026: 4th Edition Highlights",
+"default": "Egg & Chicken Fiesta 2026: 4th Edition Highlights"
+},
+{
+"key": "fie004",
+"type": "text",
+"label": "Paragraph",
+"section": "Egg & Chicken Fiesta 2026: 4th Edition Highlights",
+"default": "Two days at the Akarigbo Royal Palace Hall, where Remo's poultry industry came together to tackle Nigeria's protein gap."
+},
+{
+"key": "fie005",
+"type": "text",
+"label": "Paragraph",
+"section": "At a glance",
+"default": "01 / At a glance"
+},
+{
+"key": "fie006",
+"type": "text",
+"label": "Section heading",
+"section": "At a glance",
+"default": "At a glance"
+},
+{
+"key": "fie007",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Dates"
+},
+{
+"key": "fie008",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "Tuesday 24 – Wednesday 25 March 2026"
+},
+{
+"key": "fie009",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Venue"
+},
+{
+"key": "fie010",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "Akarigbo Royal Palace Hall, Ita Oba, Sagamu, Ogun State"
+},
+{
+"key": "fie011",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Royal Father and Grand Patron"
+},
+{
+"key": "fie012",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "HRM Oba Dr. Babatunde Adewale Ajayi, Torungbuwa II, the Akarigbo and Paramount Ruler of Remoland"
+},
+{
+"key": "fie013",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Event Chairman"
+},
+{
+"key": "fie014",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "Mr. Fidelis Nworu, MD/CEO, Agricare Ltd"
+},
+{
+"key": "fie015",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Chief Host"
+},
+{
+"key": "fie016",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "Alhaji Olayinka Lawal, Chairman, PANOG Ogun State"
+},
+{
+"key": "fie017",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Host"
+},
+{
+"key": "fie018",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "Mr. Asimi Babatunde, Chairman, PANOG Remo"
+},
+{
+"key": "fie019",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Organising Committee Chairman"
+},
+{
+"key": "fie020",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "Asiwaju Dr. Taiwo Olusanya, FNIM"
+},
+{
+"key": "fie021",
+"type": "text",
+"label": "Term",
+"section": "At a glance",
+"default": "Exhibiting companies"
+},
+{
+"key": "fie022",
+"type": "text",
+"label": "Description",
+"section": "At a glance",
+"default": "24"
+},
+{
+"key": "fie023",
+"type": "text",
+"label": "Paragraph",
+"section": "At a glance",
+"default": "02 / Theme"
+},
+{
+"key": "fie024",
+"type": "text",
+"label": "Section heading",
+"section": "At a glance",
+"default": "The theme: closing Nigeria's protein gap"
+},
+{
+"key": "fie025",
+"type": "text",
+"label": "Quote",
+"section": "At a glance",
+"default": "“Addressing the Protein Gap and Food Security Through Efficient Poultry Production”"
+},
+{
+"key": "fie026",
+"type": "text",
+"label": "Paragraph",
+"section": "At a glance",
+"default": "Low protein intake remains a serious public health problem in Nigeria, and eggs and chicken are the most affordable animal protein most families can buy. The 4th edition asked how efficient poultry production can close that gap, and what farmers need to get there: affordable feed, better infrastructure, access to finance, protection from smuggled products and better storage."
+},
+{
+"key": "fie027",
+"type": "image",
+"label": "Photo: The Akarigbo Royal Palace, Sagamu, venue of the 2026 Egg & C",
+"section": "At a glance",
+"default": "<img alt=\"The Akarigbo Royal Palace, Sagamu, venue of the 2026 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/akarigbo-palace-768.webp\" srcset=\"{T}/assets/img/photos/akarigbo-palace-320.webp 320w, {T}/assets/img/photos/akarigbo-palace-400.webp 400w, {T}/assets/img/photos/akarigbo-palace-480.webp 480w, {T}/assets/img/photos/akarigbo-palace-560.webp 560w, {T}/assets/img/photos/akarigbo-palace-640.webp 640w, {T}/assets/img/photos/akarigbo-palace-768.webp 768w, {T}/assets/img/photos/akarigbo-palace-960.webp 960w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "fie028",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "03 / Programme"
+},
+{
+"key": "fie029",
+"type": "text",
+"label": "Section heading",
+"section": "Speakers and sessions",
+"default": "Speakers and sessions"
+},
+{
+"key": "fie030",
+"type": "text",
+"label": "Short text",
+"section": "Speakers and sessions",
+"default": "Keynote"
+},
+{
+"key": "fie031",
+"type": "text",
+"label": "Sub-heading",
+"section": "Speakers and sessions",
+"default": "Dr. Taiwo Adeoye"
+},
+{
+"key": "fie032",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "Addressing the Protein Gap and Food Security Through Efficient Poultry Production"
+},
+{
+"key": "fie033",
+"type": "text",
+"label": "Short text",
+"section": "Speakers and sessions",
+"default": "Farm management"
+},
+{
+"key": "fie034",
+"type": "text",
+"label": "Sub-heading",
+"section": "Speakers and sessions",
+"default": "Dr. Odukoya Ajibola"
+},
+{
+"key": "fie035",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "Efficient Poultry Management in Warm/Wet Climate: housing, ventilation, feeding and record-keeping"
+},
+{
+"key": "fie036",
+"type": "text",
+"label": "Short text",
+"section": "Speakers and sessions",
+"default": "Animal health"
+},
+{
+"key": "fie037",
+"type": "text",
+"label": "Sub-heading",
+"section": "Speakers and sessions",
+"default": "Disease management session"
+},
+{
+"key": "fie038",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "Practical biosecurity and nutrition advice to prevent disease outbreaks"
+},
+{
+"key": "fie039",
+"type": "text",
+"label": "Short text",
+"section": "Speakers and sessions",
+"default": "Food security"
+},
+{
+"key": "fie040",
+"type": "text",
+"label": "Sub-heading",
+"section": "Speakers and sessions",
+"default": "Dr. Folusho Alabi"
+},
+{
+"key": "fie041",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "The Right to Protein: How Poultry Products Are Filling the Gap"
+},
+{
+"key": "fie042",
+"type": "text",
+"label": "Short text",
+"section": "Speakers and sessions",
+"default": "Finance"
+},
+{
+"key": "fie043",
+"type": "text",
+"label": "Sub-heading",
+"section": "Speakers and sessions",
+"default": "Mr. Taiwo Adegboyega, FCMB"
+},
+{
+"key": "fie044",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "Accessing intervention funds and agricultural loans for poultry businesses"
+},
+{
+"key": "fie045",
+"type": "text",
+"label": "Short text",
+"section": "Speakers and sessions",
+"default": "Industry"
+},
+{
+"key": "fie046",
+"type": "text",
+"label": "Sub-heading",
+"section": "Speakers and sessions",
+"default": "SoftCodes, IFF, Dutrion, Sunseed"
+},
+{
+"key": "fie047",
+"type": "text",
+"label": "Paragraph",
+"section": "Speakers and sessions",
+"default": "Farm software, nutrition and feed additives, water treatment and feed innovation"
+},
+{
+"key": "fie048",
+"type": "text",
+"label": "Paragraph",
+"section": "Royal fathers and dignitaries",
+"default": "04 / Guests"
+},
+{
+"key": "fie049",
+"type": "text",
+"label": "Section heading",
+"section": "Royal fathers and dignitaries",
+"default": "Royal fathers and dignitaries"
+},
+{
+"key": "fie050",
+"type": "text",
+"label": "Paragraph",
+"section": "Royal fathers and dignitaries",
+"default": "The Akarigbo of Remoland was represented by Oba Musiliu Oriyomi Soile, the Radanuwa of Idado, who urged stakeholders to use the palace's support to drive agricultural development across Remoland. Guests also included Oba Obayomi Sunday Olatunji, the Alado of Ado Sagamu, and Aare Dr. Adebayo Odunowo, with goodwill messages from the Remo Growth and Development Foundation."
+},
+{
+"key": "fie051",
+"type": "text",
+"label": "Paragraph",
+"section": "Royal fathers and dignitaries",
+"default": "05 / Next generation"
+},
+{
+"key": "fie052",
+"type": "text",
+"label": "Section heading",
+"section": "Royal fathers and dignitaries",
+"default": "Youth and farm-to-fork"
+},
+{
+"key": "fie053",
+"type": "text",
+"label": "Paragraph",
+"section": "Royal fathers and dignitaries",
+"default": "Students from Babcock University High School joined Day 2 to meet professionals and see live demonstrations, and the Executive Chef of Nandas Hotel showed how poultry is prepared and presented for today's consumers."
+},
+{
+"key": "fie054",
+"type": "text",
+"label": "Paragraph",
+"section": "Exhibitors",
+"default": "06 / Exhibition floor"
+},
+{
+"key": "fie055",
+"type": "text",
+"label": "Section heading",
+"section": "Exhibitors",
+"default": "Exhibitors"
+},
+{
+"key": "fie056",
+"type": "text",
+"label": "Paragraph",
+"section": "Exhibitors",
+"default": "24 companies exhibited across feed and nutrition, animal health, biosecurity, equipment, agro inputs, finance and logistics, including Animal Care, CF Feed, New Hope Liuhe, ADM, Sunseed Nigeria, Fredwise Agro, Kachelan Pharma-Research, Adamore, Turner Wright, Tomas Rogby, Dutrion, Chi Farms, Softcodes, Springfield Agro, FCMB and Kewalram Chanrai Group."
+},
+{
+"key": "fie057",
+"type": "text",
+"label": "Button text",
+"section": "Exhibitors",
+"default": "Meet All the Exhibitors"
+},
+{
+"key": "fie058",
+"type": "text",
+"label": "Paragraph",
+"section": "Photos from the Fiesta",
+"default": "07 / Photos"
+},
+{
+"key": "fie059",
+"type": "text",
+"label": "Section heading",
+"section": "Photos from the Fiesta",
+"default": "Photos from the Fiesta"
+},
+{
+"key": "fie060",
+"type": "text",
+"label": "Paragraph",
+"section": "Photos from the Fiesta",
+"default": "Moments from the Egg & Chicken Fiesta. <a class=\"tlink\" href=\"/gallery/\">View the full gallery</a>"
+},
+{
+"key": "fie061",
+"type": "text",
+"label": "Paragraph",
+"section": "Read more",
+"default": "08 / Read more"
+},
+{
+"key": "fie062",
+"type": "text",
+"label": "Section heading",
+"section": "Read more",
+"default": "Read more"
+},
+{
+"key": "fie063",
+"type": "text",
+"label": "Short text",
+"section": "Read more",
+"default": "Recap"
+},
+{
+"key": "fie064",
+"type": "text",
+"label": "Sub-heading",
+"section": "Read more",
+"default": "How the 2026 Chicken Fiesta Is Transforming Nigerian Poultry"
+},
+{
+"key": "fie065",
+"type": "text",
+"label": "Short text",
+"section": "Read more",
+"default": "Read the recap"
+},
+{
+"key": "fie066",
+"type": "text",
+"label": "Short text",
+"section": "Read more",
+"default": "Exhibitors"
+},
+{
+"key": "fie067",
+"type": "text",
+"label": "Sub-heading",
+"section": "Read more",
+"default": "A Guide to Every Exhibitor at the 4th Edition"
+},
+{
+"key": "fie068",
+"type": "text",
+"label": "Short text",
+"section": "Read more",
+"default": "Read the guide"
+},
+{
+"key": "fie069",
+"type": "text",
+"label": "Short text",
+"section": "Read more",
+"default": "Preview"
+},
+{
+"key": "fie070",
+"type": "text",
+"label": "Sub-heading",
+"section": "Read more",
+"default": "Why the 4th Egg & Chicken Fiesta Is the Biggest Yet"
+},
+{
+"key": "fie071",
+"type": "text",
+"label": "Short text",
+"section": "Read more",
+"default": "Read the preview"
+},
+{
+"key": "fie072",
+"type": "text",
+"label": "Section heading",
+"section": "The 5th edition is coming",
+"default": "The 5th edition is coming"
+},
+{
+"key": "fie073",
+"type": "text",
+"label": "Paragraph",
+"section": "The 5th edition is coming",
+"default": "Be the first to know when the date and registration are announced."
+},
+{
+"key": "fie074",
+"type": "text",
+"label": "Button text",
+"section": "The 5th edition is coming",
+"default": "Get Notified"
+},
+{
+"key": "fie075",
+"type": "text",
+"label": "Button text",
+"section": "The 5th edition is coming",
+"default": "Exhibit or Sponsor"
+}
+]

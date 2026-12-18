@@ -1,0 +1,457 @@
+[
+{
+"key": "wha001",
+"type": "image",
+"label": "Photo: Speaker at the Egg & Chicken Fiesta",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "<img alt=\"Speaker at the Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"548\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/speaker-2025-768.webp\" srcset=\"{T}/assets/img/photos-bg/speaker-2025-480.webp 480w, {T}/assets/img/photos-bg/speaker-2025-640.webp 640w, {T}/assets/img/photos-bg/speaker-2025-768.webp 768w, {T}/assets/img/photos-bg/speaker-2025-960.webp 960w, {T}/assets/img/photos-bg/speaker-2025-1200.webp 1200w, {T}/assets/img/photos-bg/speaker-2025-1440.webp 1440w, {T}/assets/img/photos-bg/speaker-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "wha002",
+"type": "text",
+"label": "Paragraph",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "What we do"
+},
+{
+"key": "wha003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "How PANOG Remo Supports Poultry Farmers"
+},
+{
+"key": "wha004",
+"type": "text",
+"label": "Paragraph",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "PANOG Remo supports poultry farmers in Remoland in six ways: we speak for them, train them, protect their welfare, help settle disputes, uphold industry standards and advise government on poultry policy."
+},
+{
+"key": "wha005",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Advocacy"
+},
+{
+"key": "wha006",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Training and capacity building"
+},
+{
+"key": "wha007",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Members' welfare"
+},
+{
+"key": "wha008",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Conflict mediation"
+},
+{
+"key": "wha009",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Upholding industry regulations"
+},
+{
+"key": "wha010",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Advisory support for government and agencies"
+},
+{
+"key": "wha011",
+"type": "text",
+"label": "Link / button text",
+"section": "How PANOG Remo Supports Poultry Farmers",
+"default": "Fiesta"
+},
+{
+"key": "wha012",
+"type": "image",
+"label": "Photo: Farmers and guests listening to a lecture at the Egg & Chick",
+"section": "Advocacy: a voice for poultry farmers",
+"default": "<img alt=\"Farmers and guests listening to a lecture at the Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/hall-audience-2024-768.webp\" srcset=\"{T}/assets/img/photos/hall-audience-2024-320.webp 320w, {T}/assets/img/photos/hall-audience-2024-400.webp 400w, {T}/assets/img/photos/hall-audience-2024-480.webp 480w, {T}/assets/img/photos/hall-audience-2024-560.webp 560w, {T}/assets/img/photos/hall-audience-2024-640.webp 640w, {T}/assets/img/photos/hall-audience-2024-768.webp 768w, {T}/assets/img/photos/hall-audience-2024-960.webp 960w, {T}/assets/img/photos/hall-audience-2024-1200.webp 1200w, {T}/assets/img/photos/hall-audience-2024-1440.webp 1440w, {T}/assets/img/photos/hall-audience-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha013",
+"type": "text",
+"label": "Section heading",
+"section": "Advocacy: a voice for poultry farmers",
+"default": "Advocacy: a voice for poultry farmers"
+},
+{
+"key": "wha014",
+"type": "text",
+"label": "Paragraph",
+"section": "Advocacy: a voice for poultry farmers",
+"default": "Feed prices, smuggled poultry products, power and infrastructure, access to finance: the problems that hurt poultry farmers are often decided far from the farm. PANOG Remo makes sure the people who make those decisions hear from Remo's farmers."
+},
+{
+"key": "wha015",
+"type": "text",
+"label": "List item",
+"section": "Advocacy: a voice for poultry farmers",
+"default": "Engagement with local government chairmen, the Ogun State Ministry of Agriculture and elected representatives"
+},
+{
+"key": "wha016",
+"type": "text",
+"label": "List item",
+"section": "Advocacy: a voice for poultry farmers",
+"default": "Public education on the value of eggs and chicken as affordable protein, through exhibitions, roadshows and the media"
+},
+{
+"key": "wha017",
+"type": "text",
+"label": "List item",
+"section": "Advocacy: a voice for poultry farmers",
+"default": "Working with the PANOG Ogun State Chapter on state-wide campaigns"
+},
+{
+"key": "wha018",
+"type": "image",
+"label": "Photo: Speaker presenting to poultry farmers at the 2025 Egg & Chic",
+"section": "Training and capacity building",
+"default": "<img alt=\"Speaker presenting to poultry farmers at the 2025 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/speaker-2025-768.webp\" srcset=\"{T}/assets/img/photos/speaker-2025-320.webp 320w, {T}/assets/img/photos/speaker-2025-400.webp 400w, {T}/assets/img/photos/speaker-2025-480.webp 480w, {T}/assets/img/photos/speaker-2025-560.webp 560w, {T}/assets/img/photos/speaker-2025-640.webp 640w, {T}/assets/img/photos/speaker-2025-768.webp 768w, {T}/assets/img/photos/speaker-2025-960.webp 960w, {T}/assets/img/photos/speaker-2025-1200.webp 1200w, {T}/assets/img/photos/speaker-2025-1440.webp 1440w, {T}/assets/img/photos/speaker-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha019",
+"type": "text",
+"label": "Section heading",
+"section": "Training and capacity building",
+"default": "Training and capacity building"
+},
+{
+"key": "wha020",
+"type": "text",
+"label": "Paragraph",
+"section": "Training and capacity building",
+"default": "Better knowledge means healthier flocks and stronger businesses. We organise seminars, workshops, conferences and expert lectures on the topics that decide a farm's results."
+},
+{
+"key": "wha021",
+"type": "text",
+"label": "List item",
+"section": "Training and capacity building",
+"default": "Feed and nutrition, and how to spot substandard feed"
+},
+{
+"key": "wha022",
+"type": "text",
+"label": "List item",
+"section": "Training and capacity building",
+"default": "Disease prevention, biosecurity and vaccination"
+},
+{
+"key": "wha023",
+"type": "text",
+"label": "List item",
+"section": "Training and capacity building",
+"default": "Farm management in Nigeria's hot, humid climate"
+},
+{
+"key": "wha024",
+"type": "text",
+"label": "List item",
+"section": "Training and capacity building",
+"default": "Record-keeping, profitability and access to agricultural finance"
+},
+{
+"key": "wha025",
+"type": "text",
+"label": "Paragraph",
+"section": "Training and capacity building",
+"default": "At the 2026 Egg & Chicken Fiesta alone, members heard expert sessions on food security, disease management, warm-climate farm management and financing for poultry businesses."
+},
+{
+"key": "wha026",
+"type": "image",
+"label": "Photo: PANOG Remo members together at the 2025 Egg & Chicken Fiesta",
+"section": "Members' welfare",
+"default": "<img alt=\"PANOG Remo members together at the 2025 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/members-group-2025-768.webp\" srcset=\"{T}/assets/img/photos/members-group-2025-320.webp 320w, {T}/assets/img/photos/members-group-2025-400.webp 400w, {T}/assets/img/photos/members-group-2025-480.webp 480w, {T}/assets/img/photos/members-group-2025-560.webp 560w, {T}/assets/img/photos/members-group-2025-640.webp 640w, {T}/assets/img/photos/members-group-2025-768.webp 768w, {T}/assets/img/photos/members-group-2025-960.webp 960w, {T}/assets/img/photos/members-group-2025-1200.webp 1200w, {T}/assets/img/photos/members-group-2025-1440.webp 1440w, {T}/assets/img/photos/members-group-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha027",
+"type": "text",
+"label": "Section heading",
+"section": "Members' welfare",
+"default": "Members' welfare"
+},
+{
+"key": "wha028",
+"type": "text",
+"label": "Paragraph",
+"section": "Members' welfare",
+"default": "We promote and protect the economic well-being of our members. Being part of PANOG Remo connects you with other farmers, suppliers and experts, and with an association that represents your interests when it matters."
+},
+{
+"key": "wha029",
+"type": "text",
+"label": "Link / button text",
+"section": "Members' welfare",
+"default": "How to become a member"
+},
+{
+"key": "wha030",
+"type": "image",
+"label": "Photo: Members and guests seated together at an association event",
+"section": "Conflict mediation",
+"default": "<img alt=\"Members and guests seated together at an association event\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/guests-seated-2024-768.webp\" srcset=\"{T}/assets/img/photos/guests-seated-2024-320.webp 320w, {T}/assets/img/photos/guests-seated-2024-400.webp 400w, {T}/assets/img/photos/guests-seated-2024-480.webp 480w, {T}/assets/img/photos/guests-seated-2024-560.webp 560w, {T}/assets/img/photos/guests-seated-2024-640.webp 640w, {T}/assets/img/photos/guests-seated-2024-768.webp 768w, {T}/assets/img/photos/guests-seated-2024-960.webp 960w, {T}/assets/img/photos/guests-seated-2024-1200.webp 1200w, {T}/assets/img/photos/guests-seated-2024-1440.webp 1440w, {T}/assets/img/photos/guests-seated-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha031",
+"type": "text",
+"label": "Section heading",
+"section": "Conflict mediation",
+"default": "Conflict mediation"
+},
+{
+"key": "wha032",
+"type": "text",
+"label": "Paragraph",
+"section": "Conflict mediation",
+"default": "Disagreements happen: between farmers and suppliers, buyers, neighbours or communities. PANOG Remo provides a trusted, neutral platform to talk issues through and reach fair agreements, saving members time, money and relationships."
+},
+{
+"key": "wha033",
+"type": "image",
+"label": "Photo: Eggs displayed for inspection at an exhibitor stand",
+"section": "Upholding industry regulations",
+"default": "<img alt=\"Eggs displayed for inspection at an exhibitor stand\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/egg-display-2025-768.webp\" srcset=\"{T}/assets/img/photos/egg-display-2025-320.webp 320w, {T}/assets/img/photos/egg-display-2025-400.webp 400w, {T}/assets/img/photos/egg-display-2025-480.webp 480w, {T}/assets/img/photos/egg-display-2025-560.webp 560w, {T}/assets/img/photos/egg-display-2025-640.webp 640w, {T}/assets/img/photos/egg-display-2025-768.webp 768w, {T}/assets/img/photos/egg-display-2025-960.webp 960w, {T}/assets/img/photos/egg-display-2025-1200.webp 1200w, {T}/assets/img/photos/egg-display-2025-1440.webp 1440w, {T}/assets/img/photos/egg-display-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha034",
+"type": "text",
+"label": "Section heading",
+"section": "Upholding industry regulations",
+"default": "Upholding industry regulations"
+},
+{
+"key": "wha035",
+"type": "text",
+"label": "Paragraph",
+"section": "Upholding industry regulations",
+"default": "Good regulation protects honest farmers and the people who eat their products. We help government promote and uphold the industry's agreed rules, and we help members understand and meet them, from good farming practice to responsible use of veterinary products."
+},
+{
+"key": "wha036",
+"type": "image",
+"label": "Photo: Award presentation to a dignitary at the 2025 Egg & Chicken ",
+"section": "Advisory support for government and agencies",
+"default": "<img alt=\"Award presentation to a dignitary at the 2025 Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"548\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/award-2025-768.webp\" srcset=\"{T}/assets/img/photos/award-2025-320.webp 320w, {T}/assets/img/photos/award-2025-400.webp 400w, {T}/assets/img/photos/award-2025-480.webp 480w, {T}/assets/img/photos/award-2025-560.webp 560w, {T}/assets/img/photos/award-2025-640.webp 640w, {T}/assets/img/photos/award-2025-768.webp 768w, {T}/assets/img/photos/award-2025-960.webp 960w, {T}/assets/img/photos/award-2025-1200.webp 1200w, {T}/assets/img/photos/award-2025-1440.webp 1440w, {T}/assets/img/photos/award-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha037",
+"type": "text",
+"label": "Section heading",
+"section": "Advisory support for government and agencies",
+"default": "Advisory support for government and agencies"
+},
+{
+"key": "wha038",
+"type": "text",
+"label": "Paragraph",
+"section": "Advisory support for government and agencies",
+"default": "Government bodies and development agencies planning poultry programmes need reliable, on-the-ground insight. PANOG Remo advises them on poultry best practice and on strategies that grow the sector and support farmers."
+},
+{
+"key": "wha039",
+"type": "text",
+"label": "Paragraph",
+"section": "The Egg & Chicken Fiesta",
+"default": "All six in one place"
+},
+{
+"key": "wha040",
+"type": "text",
+"label": "Section heading",
+"section": "The Egg & Chicken Fiesta",
+"default": "The Egg & Chicken Fiesta"
+},
+{
+"key": "wha041",
+"type": "text",
+"label": "Paragraph",
+"section": "The Egg & Chicken Fiesta",
+"default": "Our annual Egg & Chicken Fiesta brings all six roles together: training, advocacy and networking in one two-day exhibition in Sagamu."
+},
+{
+"key": "wha042",
+"type": "text",
+"label": "Button text",
+"section": "The Egg & Chicken Fiesta",
+"default": "Explore the Fiesta"
+},
+{
+"key": "wha043",
+"type": "text",
+"label": "Button text",
+"section": "The Egg & Chicken Fiesta",
+"default": "See 2026 Highlights"
+},
+{
+"key": "wha044",
+"type": "image",
+"label": "Photo: Poultry feed exhibitor stand at the Egg & Chicken Fiesta",
+"section": "The Egg & Chicken Fiesta",
+"default": "<img alt=\"Poultry feed exhibitor stand at the Egg &amp; Chicken Fiesta\" decoding=\"async\" height=\"512\" loading=\"lazy\" sizes=\"(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px\" src=\"{T}/assets/img/photos/feed-stand-2024-768.webp\" srcset=\"{T}/assets/img/photos/feed-stand-2024-320.webp 320w, {T}/assets/img/photos/feed-stand-2024-400.webp 400w, {T}/assets/img/photos/feed-stand-2024-480.webp 480w, {T}/assets/img/photos/feed-stand-2024-560.webp 560w, {T}/assets/img/photos/feed-stand-2024-640.webp 640w, {T}/assets/img/photos/feed-stand-2024-768.webp 768w, {T}/assets/img/photos/feed-stand-2024-960.webp 960w, {T}/assets/img/photos/feed-stand-2024-1200.webp 1200w, {T}/assets/img/photos/feed-stand-2024-1440.webp 1440w, {T}/assets/img/photos/feed-stand-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"sizes": "(max-width: 900px) calc(100vw - 64px), (max-width: 1240px) 42vw, 510px",
+"loading": "lazy"
+}
+},
+{
+"key": "wha045",
+"type": "text",
+"label": "Paragraph",
+"section": "Questions farmers ask us",
+"default": "Questions"
+},
+{
+"key": "wha046",
+"type": "text",
+"label": "Section heading",
+"section": "Questions farmers ask us",
+"default": "Questions farmers ask us"
+},
+{
+"key": "wha047",
+"type": "text",
+"label": "Sub-heading",
+"section": "Questions farmers ask us",
+"default": "Who can join PANOG Remo?"
+},
+{
+"key": "wha048",
+"type": "text",
+"label": "Paragraph",
+"section": "Questions farmers ask us",
+"default": "Poultry farmers and poultry-related businesses in Remoland (Sagamu, Ikenne and Remo North): broiler, layer and hatchery operators, feed and input dealers, processors and allied companies. <a href=\"/membership/\">See Membership</a>."
+},
+{
+"key": "wha049",
+"type": "text",
+"label": "Sub-heading",
+"section": "Questions farmers ask us",
+"default": "Is PANOG Remo a government agency?"
+},
+{
+"key": "wha050",
+"type": "text",
+"label": "Paragraph",
+"section": "Questions farmers ask us",
+"default": "No. We are a non-governmental association of poultry operators. We work with government on behalf of our members."
+},
+{
+"key": "wha051",
+"type": "text",
+"label": "Sub-heading",
+"section": "Questions farmers ask us",
+"default": "How do I find out about training and events?"
+},
+{
+"key": "wha052",
+"type": "text",
+"label": "Paragraph",
+"section": "Questions farmers ask us",
+"default": "Join the association, follow our <a href=\"/blog/\">news page</a> and <a href=\"/egg-and-chicken-fiesta/#notify\">register your interest</a> for the next Egg & Chicken Fiesta."
+},
+{
+"key": "wha053",
+"type": "text",
+"label": "Sub-heading",
+"section": "Questions farmers ask us",
+"default": "Can a company partner with the association?"
+},
+{
+"key": "wha054",
+"type": "text",
+"label": "Paragraph",
+"section": "Questions farmers ask us",
+"default": "Yes. Companies can exhibit or sponsor at the Fiesta and support training programmes. <a href=\"/contact-us/?topic=partner\">Contact the secretariat</a>."
+},
+{
+"key": "wha055",
+"type": "text",
+"label": "Sub-heading",
+"section": "Questions farmers ask us",
+"default": "Where is the secretariat?"
+},
+{
+"key": "wha056",
+"type": "text",
+"label": "Paragraph",
+"section": "Questions farmers ask us",
+"default": "{address}. Call <a href=\"tel:{tel}\">{phone}</a>."
+},
+{
+"key": "wha057",
+"type": "text",
+"label": "Section heading",
+"section": "Get involved",
+"default": "Get involved"
+},
+{
+"key": "wha058",
+"type": "text",
+"label": "Paragraph",
+"section": "Get involved",
+"default": "Become a member, come to the next Fiesta or partner with the association to support Remo's poultry farmers."
+},
+{
+"key": "wha059",
+"type": "text",
+"label": "Button text",
+"section": "Get involved",
+"default": "Join PANOG Remo"
+},
+{
+"key": "wha060",
+"type": "text",
+"label": "Button text",
+"section": "Get involved",
+"default": "Get in Touch"
+}
+]

@@ -1,0 +1,324 @@
+[
+{
+"key": "par001",
+"type": "image",
+"label": "Photo: Exhibitors at the Egg & Chicken Fiesta",
+"section": "Partners and Exhibitors",
+"default": "<img alt=\"Exhibitors at the Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"548\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/exhibitors-2025-768.webp\" srcset=\"{T}/assets/img/photos-bg/exhibitors-2025-480.webp 480w, {T}/assets/img/photos-bg/exhibitors-2025-640.webp 640w, {T}/assets/img/photos-bg/exhibitors-2025-768.webp 768w, {T}/assets/img/photos-bg/exhibitors-2025-960.webp 960w, {T}/assets/img/photos-bg/exhibitors-2025-1200.webp 1200w, {T}/assets/img/photos-bg/exhibitors-2025-1440.webp 1440w, {T}/assets/img/photos-bg/exhibitors-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "par002",
+"type": "text",
+"label": "Paragraph",
+"section": "Partners and Exhibitors",
+"default": "Partners"
+},
+{
+"key": "par003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Partners and Exhibitors",
+"default": "Partners and Exhibitors"
+},
+{
+"key": "par004",
+"type": "text",
+"label": "Paragraph",
+"section": "Partners and Exhibitors",
+"default": "The companies that support Remo's poultry farmers through the association and the Egg & Chicken Fiesta."
+},
+{
+"key": "par005",
+"type": "text",
+"label": "Paragraph",
+"section": "Our partners",
+"default": "01 / Partners"
+},
+{
+"key": "par006",
+"type": "text",
+"label": "Section heading",
+"section": "Our partners",
+"default": "Our partners"
+},
+{
+"key": "par007",
+"type": "text",
+"label": "Paragraph",
+"section": "Our partners",
+"default": "Feed, animal health and equipment companies that have partnered with PANOG Remo."
+},
+{
+"key": "par008",
+"type": "text",
+"label": "Paragraph",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "02 / 2026 exhibitors"
+},
+{
+"key": "par009",
+"type": "text",
+"label": "Section heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Exhibitors at the 2026 Fiesta"
+},
+{
+"key": "par010",
+"type": "text",
+"label": "Paragraph",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "24 companies exhibited at the 4th Egg & Chicken Fiesta. <a class=\"tlink\" href=\"/meet-the-companies-making-the-4th-edition-of-egg-chicken-fiesta-possible-a-guide-to-every-exhibitor/\">Read the full exhibitor guide</a>"
+},
+{
+"key": "par011",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Feed and nutrition"
+},
+{
+"key": "par012",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Animal Care Services Konsult (Animix)"
+},
+{
+"key": "par013",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "CF Feed"
+},
+{
+"key": "par014",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "New Hope Liuhe"
+},
+{
+"key": "par015",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "ADM (Danisco Animal Nutrition & Health)"
+},
+{
+"key": "par016",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Sunseed Nigeria (Feedmill Division)"
+},
+{
+"key": "par017",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Cornerstone Feeds & Concentrates"
+},
+{
+"key": "par018",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Fredwise Agro Nigeria"
+},
+{
+"key": "par019",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Veterinary and animal health"
+},
+{
+"key": "par020",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Kachelan Pharma-Research"
+},
+{
+"key": "par021",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Allwright Investment"
+},
+{
+"key": "par022",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Adamore Nigeria"
+},
+{
+"key": "par023",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Turner Wright"
+},
+{
+"key": "par024",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "SAI Animal Health"
+},
+{
+"key": "par025",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Priority Poultry Services"
+},
+{
+"key": "par026",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Biosecurity and feed safety"
+},
+{
+"key": "par027",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Tomas Rogby Nigeria (Bitek Industries)"
+},
+{
+"key": "par028",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Dutrion Resources"
+},
+{
+"key": "par029",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "IFF (Danisco Animal Nutrition & Health)"
+},
+{
+"key": "par030",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Norgem Nigeria"
+},
+{
+"key": "par031",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Equipment and infrastructure"
+},
+{
+"key": "par032",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Provider Farm & Poultry Equipment Solutions"
+},
+{
+"key": "par033",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Fartep Global"
+},
+{
+"key": "par034",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Chi Farms (TGI Group)"
+},
+{
+"key": "par035",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Softcodes International (Softmix Cloud)"
+},
+{
+"key": "par036",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Agro inputs"
+},
+{
+"key": "par037",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Springfield Agro"
+},
+{
+"key": "par038",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Financial services"
+},
+{
+"key": "par039",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "FCMB Group"
+},
+{
+"key": "par040",
+"type": "text",
+"label": "Sub-heading",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Automotive and logistics"
+},
+{
+"key": "par041",
+"type": "text",
+"label": "List item",
+"section": "Exhibitors at the 2026 Fiesta",
+"default": "Kewalram Chanrai Group"
+},
+{
+"key": "par042",
+"type": "text",
+"label": "Section heading",
+"section": "Partner with PANOG Remo",
+"default": "Partner with PANOG Remo"
+},
+{
+"key": "par043",
+"type": "text",
+"label": "Paragraph",
+"section": "Partner with PANOG Remo",
+"default": "Reach poultry farmers across Remoland. Exhibit or sponsor at the next Egg & Chicken Fiesta, or support a training programme."
+},
+{
+"key": "par044",
+"type": "text",
+"label": "Button text",
+"section": "Partner with PANOG Remo",
+"default": "Talk to Us About Partnering"
+},
+{
+"key": "par045",
+"type": "text",
+"label": "Button text",
+"section": "Partner with PANOG Remo",
+"default": "{phone}"
+}
+]

@@ -1,0 +1,408 @@
+[
+{
+"key": "mem001",
+"type": "image",
+"label": "Photo: PANOG Remo members at the Egg & Chicken Fiesta",
+"section": "Join the Poultry Association of Nigeria, Remo Zone",
+"default": "<img alt=\"PANOG Remo members at the Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"548\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/members-group-2025-768.webp\" srcset=\"{T}/assets/img/photos-bg/members-group-2025-480.webp 480w, {T}/assets/img/photos-bg/members-group-2025-640.webp 640w, {T}/assets/img/photos-bg/members-group-2025-768.webp 768w, {T}/assets/img/photos-bg/members-group-2025-960.webp 960w, {T}/assets/img/photos-bg/members-group-2025-1200.webp 1200w, {T}/assets/img/photos-bg/members-group-2025-1440.webp 1440w, {T}/assets/img/photos-bg/members-group-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "mem002",
+"type": "text",
+"label": "Paragraph",
+"section": "Join the Poultry Association of Nigeria, Remo Zone",
+"default": "Membership"
+},
+{
+"key": "mem003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Join the Poultry Association of Nigeria, Remo Zone",
+"default": "Join the Poultry Association of Nigeria, Remo Zone"
+},
+{
+"key": "mem004",
+"type": "text",
+"label": "Paragraph",
+"section": "Join the Poultry Association of Nigeria, Remo Zone",
+"default": "If you raise poultry or run a poultry-related business in Remoland, PANOG Remo is your association. Join the farmers and businesses who have spoken with one voice since 2002."
+},
+{
+"key": "mem005",
+"type": "text",
+"label": "Button text",
+"section": "Join the Poultry Association of Nigeria, Remo Zone",
+"default": "Send a Membership Request"
+},
+{
+"key": "mem006",
+"type": "text",
+"label": "Button text",
+"section": "Join the Poultry Association of Nigeria, Remo Zone",
+"default": "Call the Secretariat"
+},
+{
+"key": "mem007",
+"type": "text",
+"label": "Paragraph",
+"section": "Who can join",
+"default": "01 / Eligibility"
+},
+{
+"key": "mem008",
+"type": "text",
+"label": "Section heading",
+"section": "Who can join",
+"default": "Who can join"
+},
+{
+"key": "mem009",
+"type": "text",
+"label": "Paragraph",
+"section": "Who can join",
+"default": "Membership is open to poultry operators and allied businesses in Sagamu, Ikenne and Remo North."
+},
+{
+"key": "mem010",
+"type": "text",
+"label": "Sub-heading",
+"section": "Who can join",
+"default": "Broiler farmers"
+},
+{
+"key": "mem011",
+"type": "text",
+"label": "Sub-heading",
+"section": "Who can join",
+"default": "Egg (layer) farmers"
+},
+{
+"key": "mem012",
+"type": "text",
+"label": "Sub-heading",
+"section": "Who can join",
+"default": "Hatcheries and day-old chick suppliers"
+},
+{
+"key": "mem013",
+"type": "text",
+"label": "Sub-heading",
+"section": "Who can join",
+"default": "Feed millers, feed and input dealers"
+},
+{
+"key": "mem014",
+"type": "text",
+"label": "Sub-heading",
+"section": "Who can join",
+"default": "Poultry processors and egg distributors"
+},
+{
+"key": "mem015",
+"type": "text",
+"label": "Sub-heading",
+"section": "Who can join",
+"default": "Veterinary, equipment and allied businesses"
+},
+{
+"key": "mem016",
+"type": "text",
+"label": "Paragraph",
+"section": "Why join PANOG Remo",
+"default": "02 / Benefits"
+},
+{
+"key": "mem017",
+"type": "text",
+"label": "Section heading",
+"section": "Why join PANOG Remo",
+"default": "Why join PANOG Remo"
+},
+{
+"key": "mem018",
+"type": "text",
+"label": "Short text",
+"section": "Why join PANOG Remo",
+"default": "01"
+},
+{
+"key": "mem019",
+"type": "text",
+"label": "Sub-heading",
+"section": "Why join PANOG Remo",
+"default": "A stronger voice"
+},
+{
+"key": "mem020",
+"type": "text",
+"label": "Paragraph",
+"section": "Why join PANOG Remo",
+"default": "Your concerns about feed costs, regulations and markets reach local, state and national decision-makers through the association."
+},
+{
+"key": "mem021",
+"type": "text",
+"label": "Short text",
+"section": "Why join PANOG Remo",
+"default": "02"
+},
+{
+"key": "mem022",
+"type": "text",
+"label": "Sub-heading",
+"section": "Why join PANOG Remo",
+"default": "Knowledge that pays"
+},
+{
+"key": "mem023",
+"type": "text",
+"label": "Paragraph",
+"section": "Why join PANOG Remo",
+"default": "Seminars, workshops and expert lectures on nutrition, disease control, farm management and finance."
+},
+{
+"key": "mem024",
+"type": "text",
+"label": "Short text",
+"section": "Why join PANOG Remo",
+"default": "03"
+},
+{
+"key": "mem025",
+"type": "text",
+"label": "Sub-heading",
+"section": "Why join PANOG Remo",
+"default": "The right connections"
+},
+{
+"key": "mem026",
+"type": "text",
+"label": "Paragraph",
+"section": "Why join PANOG Remo",
+"default": "Meet other farmers, feed and vet suppliers, equipment companies and banks, at meetings and at the Egg & Chicken Fiesta."
+},
+{
+"key": "mem027",
+"type": "text",
+"label": "Short text",
+"section": "Why join PANOG Remo",
+"default": "04"
+},
+{
+"key": "mem028",
+"type": "text",
+"label": "Sub-heading",
+"section": "Why join PANOG Remo",
+"default": "An association on your side"
+},
+{
+"key": "mem029",
+"type": "text",
+"label": "Paragraph",
+"section": "Why join PANOG Remo",
+"default": "We promote members' welfare and offer fair mediation when disputes arise."
+},
+{
+"key": "mem030",
+"type": "text",
+"label": "Paragraph",
+"section": "How to join",
+"default": "03 / Steps"
+},
+{
+"key": "mem031",
+"type": "text",
+"label": "Section heading",
+"section": "How to join",
+"default": "How to join"
+},
+{
+"key": "mem032",
+"type": "text",
+"label": "Short text",
+"section": "How to join",
+"default": "1"
+},
+{
+"key": "mem033",
+"type": "text",
+"label": "Sub-heading",
+"section": "How to join",
+"default": "Get in touch"
+},
+{
+"key": "mem034",
+"type": "text",
+"label": "Paragraph",
+"section": "How to join",
+"default": "Send the form below, call <a href=\"tel:{tel}\">{phone}</a> or visit the secretariat at Shop 40, Sagamu Modern Shopping Complex, Ijoku, Sagamu."
+},
+{
+"key": "mem035",
+"type": "text",
+"label": "Short text",
+"section": "How to join",
+"default": "2"
+},
+{
+"key": "mem036",
+"type": "text",
+"label": "Sub-heading",
+"section": "How to join",
+"default": "Talk to the secretariat"
+},
+{
+"key": "mem037",
+"type": "text",
+"label": "Paragraph",
+"section": "How to join",
+"default": "We'll explain membership, answer your questions and tell you what you need to register."
+},
+{
+"key": "mem038",
+"type": "text",
+"label": "Short text",
+"section": "How to join",
+"default": "3"
+},
+{
+"key": "mem039",
+"type": "text",
+"label": "Sub-heading",
+"section": "How to join",
+"default": "Become a member"
+},
+{
+"key": "mem040",
+"type": "text",
+"label": "Paragraph",
+"section": "How to join",
+"default": "Complete your registration and join the association's meetings, training and events."
+},
+{
+"key": "mem041",
+"type": "text",
+"label": "Paragraph",
+"section": "Send a membership request",
+"default": "04 / Membership request"
+},
+{
+"key": "mem042",
+"type": "text",
+"label": "Section heading",
+"section": "Send a membership request",
+"default": "Send a membership request"
+},
+{
+"key": "mem043",
+"type": "text",
+"label": "Paragraph",
+"section": "Send a membership request",
+"default": "Tell us about your farm or business. The secretariat will call or WhatsApp you to explain the next steps."
+},
+{
+"key": "mem044",
+"type": "text",
+"label": "Bold text",
+"section": "Send a membership request",
+"default": "Prefer to call?"
+},
+{
+"key": "mem045",
+"type": "text",
+"label": "Link / button text",
+"section": "Send a membership request",
+"default": "{phone}"
+},
+{
+"key": "mem046",
+"type": "text",
+"label": "Bold text",
+"section": "Send a membership request",
+"default": "Visit the secretariat"
+},
+{
+"key": "mem047",
+"type": "text",
+"label": "Short text",
+"section": "Send a membership request",
+"default": "{address}"
+},
+{
+"key": "mem048",
+"type": "text",
+"label": "Paragraph",
+"section": "Membership questions",
+"default": "Questions"
+},
+{
+"key": "mem049",
+"type": "text",
+"label": "Section heading",
+"section": "Membership questions",
+"default": "Membership questions"
+},
+{
+"key": "mem050",
+"type": "text",
+"label": "Sub-heading",
+"section": "Membership questions",
+"default": "I'm a small or backyard farmer. Can I join?"
+},
+{
+"key": "mem051",
+"type": "text",
+"label": "Paragraph",
+"section": "Membership questions",
+"default": "Yes. The association represents poultry farmers of every size. Get in touch and the secretariat will guide you."
+},
+{
+"key": "mem052",
+"type": "text",
+"label": "Sub-heading",
+"section": "Membership questions",
+"default": "My farm is outside Remo. What should I do?"
+},
+{
+"key": "mem053",
+"type": "text",
+"label": "Paragraph",
+"section": "Membership questions",
+"default": "Ogun State has other PANOG zones (Egba, Ijebu, Yewa, Ota and Mowe). Contact the PANOG Ogun State Chapter at <a href=\"https://panog.org.ng\" rel=\"noopener\">panog.org.ng</a> to find your zone."
+},
+{
+"key": "mem054",
+"type": "text",
+"label": "Sub-heading",
+"section": "Membership questions",
+"default": "How much are membership dues?"
+},
+{
+"key": "mem055",
+"type": "text",
+"label": "Paragraph",
+"section": "Membership questions",
+"default": "The secretariat will explain dues and registration when you get in touch."
+},
+{
+"key": "mem056",
+"type": "text",
+"label": "Sub-heading",
+"section": "Membership questions",
+"default": "Do members hear about the Egg & Chicken Fiesta first?"
+},
+{
+"key": "mem057",
+"type": "text",
+"label": "Paragraph",
+"section": "Membership questions",
+"default": "Members are kept informed about association events, including the Fiesta. Anyone can also <a href=\"/egg-and-chicken-fiesta/#notify\">get notified</a> about the 5th edition."
+}
+]

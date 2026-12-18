@@ -1,0 +1,163 @@
+[
+{
+"key": "con001",
+"type": "image",
+"label": "Photo: PANOG Remo executives",
+"section": "Contact the PANOG Remo Secretariat",
+"default": "<img alt=\"PANOG Remo executives\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"512\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/executives-2024-768.webp\" srcset=\"{T}/assets/img/photos-bg/executives-2024-480.webp 480w, {T}/assets/img/photos-bg/executives-2024-640.webp 640w, {T}/assets/img/photos-bg/executives-2024-768.webp 768w, {T}/assets/img/photos-bg/executives-2024-960.webp 960w, {T}/assets/img/photos-bg/executives-2024-1200.webp 1200w, {T}/assets/img/photos-bg/executives-2024-1440.webp 1440w, {T}/assets/img/photos-bg/executives-2024.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "con002",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact the PANOG Remo Secretariat",
+"default": "Contact"
+},
+{
+"key": "con003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Contact the PANOG Remo Secretariat",
+"default": "Contact the PANOG Remo Secretariat"
+},
+{
+"key": "con004",
+"type": "text",
+"label": "Paragraph",
+"section": "Contact the PANOG Remo Secretariat",
+"default": "Questions about membership, the Fiesta, exhibiting or working with us? We're here to help."
+},
+{
+"key": "con005",
+"type": "text",
+"label": "Section heading",
+"section": "Reach us directly",
+"default": "Reach us directly"
+},
+{
+"key": "con006",
+"type": "text",
+"label": "Sub-heading",
+"section": "Reach us directly",
+"default": "Call or WhatsApp"
+},
+{
+"key": "con007",
+"type": "text",
+"label": "Paragraph",
+"section": "Reach us directly",
+"default": "{phone}"
+},
+{
+"key": "con008",
+"type": "text",
+"label": "Sub-heading",
+"section": "Reach us directly",
+"default": "Email"
+},
+{
+"key": "con009",
+"type": "text",
+"label": "Paragraph",
+"section": "Reach us directly",
+"default": "{email}"
+},
+{
+"key": "con010",
+"type": "text",
+"label": "Sub-heading",
+"section": "Reach us directly",
+"default": "Visit the secretariat"
+},
+{
+"key": "con011",
+"type": "text",
+"label": "Paragraph",
+"section": "Reach us directly",
+"default": "{address}"
+},
+{
+"key": "con012",
+"type": "text",
+"label": "Short text",
+"section": "Reach us directly",
+"default": "Get directions"
+},
+{
+"key": "con013",
+"type": "text",
+"label": "Paragraph",
+"section": "Send us a message",
+"default": "Send a message"
+},
+{
+"key": "con014",
+"type": "text",
+"label": "Section heading",
+"section": "Send us a message",
+"default": "Send us a message"
+},
+{
+"key": "con015",
+"type": "text",
+"label": "Paragraph",
+"section": "Send us a message",
+"default": "Fill in the form and the secretariat will get back to you by phone, WhatsApp or email."
+},
+{
+"key": "con016",
+"type": "text",
+"label": "Sub-heading",
+"section": "Send us a message",
+"default": "What happens next"
+},
+{
+"key": "con017",
+"type": "text",
+"label": "Short text",
+"section": "Send us a message",
+"default": "1"
+},
+{
+"key": "con018",
+"type": "text",
+"label": "Paragraph",
+"section": "Send us a message",
+"default": "The secretariat reads your message."
+},
+{
+"key": "con019",
+"type": "text",
+"label": "Short text",
+"section": "Send us a message",
+"default": "2"
+},
+{
+"key": "con020",
+"type": "text",
+"label": "Paragraph",
+"section": "Send us a message",
+"default": "We call, WhatsApp or email you back."
+},
+{
+"key": "con021",
+"type": "text",
+"label": "Short text",
+"section": "Send us a message",
+"default": "3"
+},
+{
+"key": "con022",
+"type": "text",
+"label": "Paragraph",
+"section": "Send us a message",
+"default": "We connect you with the right person."
+}
+]

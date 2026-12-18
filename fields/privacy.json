@@ -1,0 +1,135 @@
+[
+{
+"key": "pri001",
+"type": "text",
+"label": "Paragraph",
+"section": "Privacy Policy",
+"default": "Privacy"
+},
+{
+"key": "pri002",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "Privacy Policy",
+"default": "Privacy Policy"
+},
+{
+"key": "pri003",
+"type": "text",
+"label": "Paragraph",
+"section": "Privacy Policy",
+"default": "How PANOG Remo handles the details you send through this website."
+},
+{
+"key": "pri004",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "This policy explains what information the Poultry Association of Nigeria, Ogun State Chapter, Remo Zone (PANOG Remo) collects through this website and how we use it."
+},
+{
+"key": "pri005",
+"type": "text",
+"label": "Section heading",
+"section": "What we collect",
+"default": "What we collect"
+},
+{
+"key": "pri006",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "When you use our contact, membership or Fiesta \"notify me\" forms, we collect the details you type in: your name, phone number, email address (optional), farm or business details, and your message. We do not ask for payment details or documents on this website."
+},
+{
+"key": "pri007",
+"type": "text",
+"label": "Section heading",
+"section": "What we collect",
+"default": "Why we use it"
+},
+{
+"key": "pri008",
+"type": "text",
+"label": "List item",
+"section": "What we collect",
+"default": "To reply to your message or enquiry."
+},
+{
+"key": "pri009",
+"type": "text",
+"label": "List item",
+"section": "What we collect",
+"default": "To process your membership request and explain the next steps."
+},
+{
+"key": "pri010",
+"type": "text",
+"label": "List item",
+"section": "What we collect",
+"default": "To tell you when the next Egg & Chicken Fiesta is announced, if you asked us to."
+},
+{
+"key": "pri011",
+"type": "text",
+"label": "Section heading",
+"section": "What we collect",
+"default": "Where it goes"
+},
+{
+"key": "pri012",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "Form messages are sent to the association's email ({email}) and a copy is kept in a private folder on our web server that the public cannot access. We do not sell or share your details with third parties for marketing."
+},
+{
+"key": "pri013",
+"type": "text",
+"label": "Section heading",
+"section": "What we collect",
+"default": "How long we keep it"
+},
+{
+"key": "pri014",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "We keep enquiries only as long as we need them to respond and manage membership or event communication, then delete them."
+},
+{
+"key": "pri015",
+"type": "text",
+"label": "Section heading",
+"section": "What we collect",
+"default": "Your choices"
+},
+{
+"key": "pri016",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "To see, correct or delete the details you sent us, or to stop receiving Fiesta updates, email <a href=\"mailto:{email}\">{email}</a> or call <a href=\"tel:{tel}\">{phone}</a>."
+},
+{
+"key": "pri017",
+"type": "text",
+"label": "Section heading",
+"section": "What we collect",
+"default": "Security"
+},
+{
+"key": "pri018",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "The website uses HTTPS and our forms include spam and abuse protection."
+},
+{
+"key": "pri019",
+"type": "text",
+"label": "Paragraph",
+"section": "What we collect",
+"default": "<small>Last updated: 13 November 2026</small>"
+}
+]

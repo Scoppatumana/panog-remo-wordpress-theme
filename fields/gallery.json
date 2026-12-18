@@ -1,0 +1,93 @@
+[
+{
+"key": "gal001",
+"type": "image",
+"label": "Photo: Crowd at the Egg & Chicken Fiesta",
+"section": "PANOG Remo Photo Gallery",
+"default": "<img alt=\"Crowd at the Egg &amp; Chicken Fiesta\" class=\"bg\" decoding=\"async\" fetchpriority=\"high\" height=\"548\" sizes=\"100vw\" src=\"{T}/assets/img/photos-bg/crowd-2025-768.webp\" srcset=\"{T}/assets/img/photos-bg/crowd-2025-480.webp 480w, {T}/assets/img/photos-bg/crowd-2025-640.webp 640w, {T}/assets/img/photos-bg/crowd-2025-768.webp 768w, {T}/assets/img/photos-bg/crowd-2025-960.webp 960w, {T}/assets/img/photos-bg/crowd-2025-1200.webp 1200w, {T}/assets/img/photos-bg/crowd-2025-1440.webp 1440w, {T}/assets/img/photos-bg/crowd-2025.webp 1920w\" width=\"768\"/>",
+"attrs": {
+"class": [
+"bg"
+],
+"sizes": "100vw",
+"fetchpriority": "high"
+}
+},
+{
+"key": "gal002",
+"type": "text",
+"label": "Paragraph",
+"section": "PANOG Remo Photo Gallery",
+"default": "Gallery"
+},
+{
+"key": "gal003",
+"type": "text",
+"label": "Main heading (H1)",
+"section": "PANOG Remo Photo Gallery",
+"default": "PANOG Remo Photo Gallery"
+},
+{
+"key": "gal004",
+"type": "text",
+"label": "Paragraph",
+"section": "PANOG Remo Photo Gallery",
+"default": "Moments from the Egg & Chicken Fiesta and the life of the association."
+},
+{
+"key": "gal005",
+"type": "text",
+"label": "Section heading",
+"section": "Egg & Chicken Fiesta 2025 34 photos",
+"default": "Egg & Chicken Fiesta 2025 <small>34 photos</small>"
+},
+{
+"key": "gal006",
+"type": "text",
+"label": "Section heading",
+"section": "Egg & Chicken Fiesta 2024 35 photos",
+"default": "Egg & Chicken Fiesta 2024 <small>35 photos</small>"
+},
+{
+"key": "gal007",
+"type": "text",
+"label": "Section heading",
+"section": "Egg & Chicken Fiesta 2023 23 photos",
+"default": "Egg & Chicken Fiesta 2023 <small>23 photos</small>"
+},
+{
+"key": "gal008",
+"type": "text",
+"label": "Section heading",
+"section": "Exhibitors 4 photos",
+"default": "Exhibitors <small>4 photos</small>"
+},
+{
+"key": "gal009",
+"type": "text",
+"label": "Section heading",
+"section": "More moments 8 photos",
+"default": "More moments <small>8 photos</small>"
+},
+{
+"key": "gal010",
+"type": "text",
+"label": "Section heading",
+"section": "Next up: the 5th edition",
+"default": "Next up: the 5th edition"
+},
+{
+"key": "gal011",
+"type": "text",
+"label": "Paragraph",
+"section": "Next up: the 5th edition",
+"default": "Be the first to know when the date for the next Egg & Chicken Fiesta is announced."
+},
+{
+"key": "gal012",
+"type": "text",
+"label": "Button text",
+"section": "Next up: the 5th edition",
+"default": "Get Notified"
+}
+]
